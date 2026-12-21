@@ -14,7 +14,7 @@ require (
 	github.com/yuin/goldmark v1.8.8
 	github.com/yuin/goldmark-meta v1.1.0
 	github.com/yuin/goldmark-meta/v2 v2.0.3
-	github.com/yuin/goldmark/v2 v2.2.0
+	github.com/yuin/goldmark/v2 v2.2.1
 )
 
 require (
